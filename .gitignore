@@ -1,0 +1,26 @@
+# Python and notebooks
+.ipynb_checkpoints/
+__pycache__/
+**/__pycache__/
+**pycache**/
+*.pyc
+
+# Virtual environments and secrets
+.venv/
+venv/
+.env
+.env.*
+
+# Operating-system and office files
+.DS_Store
+Thumbs.db
+~$*
+
+# Temporary and generated files
+*.tmp
+*.log
+work/
+outputs/
+
+# Source archives are retained outside the repository
+*.zip
